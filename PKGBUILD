@@ -7,7 +7,7 @@ _extramodules=extramodules-5.4-MANJARO
 pkgname=$_linuxprefix-catalyst
 _pkgname=catalyst
 pkgver=15.201.1151
-pkgrel=0.8
+pkgrel=3
 epoch=1
 _pkgver=15.201.1151
 provides=("$_pkgname=$_pkgver")
